@@ -1,108 +1,126 @@
-<h1 align="center">Hi 👋, I'm Shree Alasande</h1>
-<h3 align="center">Software Developer</h3>
+<!-- ───────────── HEADER ───────────── -->
+<div align="center">
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=shree2124&label=Profile%20Views&color=0e75b6&style=flat" alt="shree2124" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=230&section=header&text=Shree%20Alasande&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Developer&descSize=20&descAlignY=58" width="100%" alt="header" />
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=shree2124&theme=algolia&margin-w=15" alt="GitHub Trophies" />
-  </a>
-</p>
+<a href="https://github.com/Shree2124">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00F7FF&center=true&vCenter=true&width=700&height=45&lines=Full+Stack+Web+Developer;React+%7C+Node.js+%7C+Express+%7C+MongoDB;Django+%2B+Python+backends;Performance+%26+scalable+systems;AI-powered+platforms+%26+SaaS" alt="Typing SVG" />
+</a>
 
----
+<br/>
 
-## 👨‍💻 About Me
+<img src="https://komarev.com/ghpvc/?username=shree2124&label=Profile%20Views&color=0e75b6&style=for-the-badge" alt="profile views" />
+<img src="https://img.shields.io/github/followers/shree2124?style=for-the-badge&logo=github&color=161b22&labelColor=0d1117" alt="followers" />
 
-- 🔥 Passionate **Full Stack Web Developer** from India  
-- 🌱 Currently focusing on **performance optimization & scalable systems**
-- 🧠 Interested in **AI-powered platforms, SaaS products, and real-world problem solving**
-- 👨‍💻 All projects: **[GitHub](https://github.com/Shree2124)**
-- 💬 Ask me about **React, Node.js, Express, MongoDB, Django, Python, JavaScript**
-- 📫 Reach me at: **shreealasande@gmail.com**
-- 🌐 Portfolio: **[shree-a-portfolio.vercel.app](https://shree-a-portfolio.vercel.app/)**
+</div>
 
----
+<br/>
 
-## 🤝 Connect With Me
+<!-- ───────────── ABOUT ───────────── -->
+## `>_ whoami`
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/shree-alasande/" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
-  </a>
-  <a href="https://leetcode.com/shreealasande/" target="_blank">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" height="30" width="40"/>
-  </a>
-</p>
+```js
+const shree = {
+  role: "Full Stack Web Developer",
+  location: "India",
+  focus: ["performance optimization", "scalable systems"],
+  interests: ["AI-powered platforms", "SaaS products", "real-world problem solving"],
+  stack: ["React", "Node.js", "Express", "MongoDB", "Django", "Python", "JavaScript"],
+  askMeAbout: "anything in the stack above",
+  contact: "shreealasande@gmail.com",
+};
+```
 
----
+<br/>
 
-<h3 align="left">🛠️ Languages & Tools</h3>
+<!-- ───────────── LINKS ───────────── -->
+## `>_ connect`
 
-<h4>👨‍💻 Programming Languages</h4>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40"/>
-</p>
+<div align="center">
 
-<hr/>
+<a href="https://shree-a-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" /></a>
+<a href="https://www.linkedin.com/in/shree-alasande/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://leetcode.com/shreealasande/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
+<a href="mailto:shreealasande@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://github.com/Shree2124"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 
-<h4>🌐 Frontend Development</h4>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/>
-</p>
+</div>
 
-<hr/>
+<br/>
 
-<h4>🧠 Backend & APIs</h4>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" width="40"/>
-  <img src="https://cdn.worldvectorlogo.com/logos/django.svg" width="40"/>
-</p>
+<!-- ───────────── TECH STACK ───────────── -->
+## `>_ ls ./tech-stack`
 
-<hr/>
+<table align="center">
+  <tr>
+    <td align="center"><b>Languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=js,python,java,c,cpp&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,express,django&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td>
+      <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql&theme=dark" />
+      <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" />
+      <img src="https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><b>BaaS</b></td>
+    <td><img src="https://skillicons.dev/icons?i=appwrite&theme=dark" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,postman,figma&theme=dark" /></td>
+  </tr>
+</table>
 
-<h4>🗄️ Databases</h4>
-<p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/>
-  <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" width="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="40"/>
-</p>
+<br/>
 
-<hr/>
+<!-- ───────────── STATS ───────────── -->
+## `>_ git stats`
 
-<h4>☁️ Backend Services / BaaS</h4>
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/appwriteio/appwriteio-icon.svg" width="40"/>
-</p>
+<div align="center">
 
-<hr/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=shree2124&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shree2124&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117" />
 
-<h4>🧰 Tools & Platforms</h4>
-<p align="left">
-  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/>
-  <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="40"/>
-</p>
+<br/>
 
---
+<img src="https://streak-stats.demolab.com?user=shree2124&theme=tokyonight&hide_border=true&background=0d1117" />
 
-## 📊 GitHub Stats
+<br/><br/>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=shree2124&show_icons=true&theme=react" height="170"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shree2124&layout=compact&theme=react" height="170"/>
-</p>
+<img src="https://github-profile-trophy.vercel.app/?username=shree2124&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10" />
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shree2124&theme=react" />
-</p>
+</div>
+
+<br/>
+
+<!-- ───────────── ACTIVITY ───────────── -->
+## `>_ contribution graph`
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shree2124&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" width="100%" />
+</div>
+
+<br/>
+
+<!-- ───────────── SNAKE ───────────── -->
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Shree2124/Shree2124/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Shree2124/Shree2124/output/github-snake.svg" />
+    <img alt="snake animation" src="https://raw.githubusercontent.com/Shree2124/Shree2124/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<!-- ───────────── FOOTER ───────────── -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,18,24&height=120&section=footer" width="100%" alt="footer" />
