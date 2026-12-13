@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" width="100%" alt="Shree Alasande, Software Developer" />
+<img src="assets/banner.svg" width="100%" alt="Shree Alasande, Software Developer" />
 
 <br/>
 
@@ -41,16 +41,16 @@ const shree = {
 ## `>_ stats`
 
 <div align="center">
-  <img src="./stats.svg" width="49%" alt="GitHub stats" />
-  <img src="./langs.svg" width="49%" alt="Top languages" />
+  <img src="assets/stats.svg" width="49%" alt="GitHub stats" />
+  <img src="assets/langs.svg" width="49%" alt="Top languages" />
 </div>
 
 <br/>
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./github-snake.svg" />
-    <img alt="contribution snake" src="./github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/github-snake.svg" />
+    <img alt="contribution snake" src="assets/github-snake-dark.svg" />
   </picture>
 </div>
