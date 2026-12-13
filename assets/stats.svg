@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 352" width="480" height="352" role="img" aria-label="Shree2124 / stats">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
+  <clipPath id="clip"><rect width="480" height="352" rx="20"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="480" height="352" fill="url(#bg)"/>
+  <g filter="url(#blur)"><circle cx="96.0" cy="70.4" r="80" fill="#38bdf8" opacity=".45"/><circle cx="408.0" cy="299.2" r="90" fill="#8b5cf6" opacity=".4"/></g>
+  <rect x="14" y="14" width="452" height="324" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+  <text x="38" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#94a3b8">&gt;_ Shree2124 / stats</text>
+  <g><animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.5s" fill="freeze"/>
+  <text x="40" y="92" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">1.0k</text>
+  <text x="40" y="112" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Contributions (1y)</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.5s" fill="freeze"/>
+  <text x="250" y="92" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">245</text>
+  <text x="250" y="112" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Commits (1y)</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.5s" fill="freeze"/>
+  <text x="40" y="150" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">14</text>
+  <text x="40" y="170" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Pull requests</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.5s" fill="freeze"/>
+  <text x="250" y="150" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">13</text>
+  <text x="250" y="170" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Issues</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.5s" fill="freeze"/>
+  <text x="40" y="208" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">31</text>
+  <text x="40" y="228" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Public repos</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.5s" fill="freeze"/>
+  <text x="250" y="208" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">3</text>
+  <text x="250" y="228" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Stars earned</text></g><g><animate attributeName="opacity" from="0" to="1" begin="0.72s" dur="0.5s" fill="freeze"/>
+  <text x="40" y="266" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="url(#accent)">14</text>
+  <text x="40" y="286" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#94a3b8">Followers</text></g>
+</g>
+</svg>
