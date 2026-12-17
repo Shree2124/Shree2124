@@ -1,35 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 276" width="480" height="276" role="img" aria-label="Shree2124 / top languages">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-label="Shree2124 / top languages">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
   <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
   <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".3"/></linearGradient>
   <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
-  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38"/></filter>
-  <clipPath id="clip"><rect width="480" height="276" rx="20"/></clipPath>
+  <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <clipPath id="clip"><rect width="440" height="340" rx="22"/></clipPath>
 </defs>
 <g clip-path="url(#clip)">
-  <rect width="480" height="276" fill="url(#bg)"/>
-  <g filter="url(#blur)"><circle cx="96.0" cy="55.2" r="80" fill="#38bdf8" opacity=".45"/><circle cx="408.0" cy="234.6" r="90" fill="#8b5cf6" opacity=".4"/></g>
-  <rect x="14" y="14" width="452" height="248" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
-  <text x="38" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" fill="#94a3b8">&gt;_ Shree2124 / top languages</text>
-  <text x="40" y="82" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">TypeScript</text>
-<text x="440" y="82" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">77.0%</text>
-<rect x="40" y="89" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="89" width="307.9" height="5" rx="2.5" fill="#3178c6"><animate attributeName="width" from="0" to="307.9" begin="0.00s" dur="0.9s" fill="freeze"/></rect><text x="40" y="108" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">Python</text>
-<text x="440" y="108" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">10.0%</text>
-<rect x="40" y="115" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="115" width="40.1" height="5" rx="2.5" fill="#3572A5"><animate attributeName="width" from="0" to="40.1" begin="0.12s" dur="0.9s" fill="freeze"/></rect><text x="40" y="134" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">Jupyter Notebook</text>
-<text x="440" y="134" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">4.0%</text>
-<rect x="40" y="141" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="141" width="16.1" height="5" rx="2.5" fill="#DA5B0B"><animate attributeName="width" from="0" to="16.1" begin="0.24s" dur="0.9s" fill="freeze"/></rect><text x="40" y="160" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">HTML</text>
-<text x="440" y="160" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">3.4%</text>
-<rect x="40" y="167" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="167" width="13.6" height="5" rx="2.5" fill="#e34c26"><animate attributeName="width" from="0" to="13.6" begin="0.36s" dur="0.9s" fill="freeze"/></rect><text x="40" y="186" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">JavaScript</text>
-<text x="440" y="186" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">3.4%</text>
-<rect x="40" y="193" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="193" width="13.5" height="5" rx="2.5" fill="#f1e05a"><animate attributeName="width" from="0" to="13.5" begin="0.48s" dur="0.9s" fill="freeze"/></rect><text x="40" y="212" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12.5" fill="#e2e8f0">Java</text>
-<text x="440" y="212" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" fill="#94a3b8">2.2%</text>
-<rect x="40" y="219" width="400" height="5" rx="2.5" fill="#fff" opacity=".07"/>
-<rect x="40" y="219" width="8.8" height="5" rx="2.5" fill="#b07219"><animate attributeName="width" from="0" to="8.8" begin="0.60s" dur="0.9s" fill="freeze"/></rect>
+  <rect width="440" height="340" fill="url(#bg)"/>
+  <g filter="url(#blur)"><circle cx="66" cy="51" r="90" fill="#38bdf8" opacity=".4"/><circle cx="387" cy="306" r="100" fill="#8b5cf6" opacity=".38"/></g>
+  <rect x="12" y="12" width="416" height="316" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+  <text x="38" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" fill="#94a3b8">&gt;_ Shree2124 / top languages</text>
+  <circle cx="112" cy="180" r="62" fill="none" stroke="#3178c6" stroke-width="26" stroke-dasharray="296.8 389.6" stroke-dashoffset="0.0" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.00s" dur="0.5s" fill="freeze"/></circle><circle cx="112" cy="180" r="62" fill="none" stroke="#4b8bbe" stroke-width="26" stroke-dasharray="36.0 389.6" stroke-dashoffset="-299.8" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.12s" dur="0.5s" fill="freeze"/></circle><circle cx="112" cy="180" r="62" fill="none" stroke="#DA5B0B" stroke-width="26" stroke-dasharray="12.7 389.6" stroke-dashoffset="-338.9" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.24s" dur="0.5s" fill="freeze"/></circle><circle cx="112" cy="180" r="62" fill="none" stroke="#e34c26" stroke-width="26" stroke-dasharray="10.3 389.6" stroke-dashoffset="-354.6" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.36s" dur="0.5s" fill="freeze"/></circle><circle cx="112" cy="180" r="62" fill="none" stroke="#f1e05a" stroke-width="26" stroke-dasharray="10.2 389.6" stroke-dashoffset="-367.9" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.48s" dur="0.5s" fill="freeze"/></circle><circle cx="112" cy="180" r="62" fill="none" stroke="#e76f00" stroke-width="26" stroke-dasharray="5.5 389.6" stroke-dashoffset="-381.0" transform="rotate(-90 112 180)" opacity="1">
+          <animate attributeName="opacity" from="0" to="1" begin="0.60s" dur="0.5s" fill="freeze"/></circle><text x="112" y="186" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="26" font-weight="700" fill="#ffffff" >77%</text><text x="112" y="206" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="12" font-weight="400" fill="#94a3b8" >TypeScript</text><circle cx="214" cy="107" r="6" fill="#3178c6"/><text x="230" y="112" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >TypeScript</text><text x="404" y="112" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >77.0%</text><circle cx="214" cy="141" r="6" fill="#4b8bbe"/><text x="230" y="146" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >Python</text><text x="404" y="146" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >10.0%</text><circle cx="214" cy="175" r="6" fill="#DA5B0B"/><text x="230" y="180" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >Jupyter Notebook</text><text x="404" y="180" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >4.0%</text><circle cx="214" cy="209" r="6" fill="#e34c26"/><text x="230" y="214" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >HTML</text><text x="404" y="214" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >3.4%</text><circle cx="214" cy="243" r="6" fill="#f1e05a"/><text x="230" y="248" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >JavaScript</text><text x="404" y="248" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >3.4%</text><circle cx="214" cy="277" r="6" fill="#e76f00"/><text x="230" y="282" text-anchor="start" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="400" fill="#e2e8f0" >Java</text><text x="404" y="282" text-anchor="end" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="13" font-weight="400" fill="#94a3b8" >2.2%</text>
 </g>
 </svg>

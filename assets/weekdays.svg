@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 340" width="440" height="340" role="img" aria-label="Shree2124 / weekday activity">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a0f1f"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/></linearGradient>
+  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".4"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#7dd3fc" stop-opacity=".3"/></linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+  <linearGradient id="accentV" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7dd3fc" stop-opacity=".45"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></linearGradient>
+  <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+  <clipPath id="clip"><rect width="440" height="340" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+  <rect width="440" height="340" fill="url(#bg)"/>
+  <g filter="url(#blur)"><circle cx="66" cy="51" r="90" fill="#38bdf8" opacity=".4"/><circle cx="387" cy="306" r="100" fill="#8b5cf6" opacity=".38"/></g>
+  <rect x="12" y="12" width="416" height="316" rx="18" fill="url(#glass)" stroke="url(#edge)" stroke-width="1.2"/>
+  <text x="38" y="52" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="14" fill="#94a3b8">&gt;_ Shree2124 / weekday activity</text>
+  <rect x="40" y="137.8" width="36" height="124.2" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="124.2" begin="0.00s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="137.8" begin="0.00s" dur="0.8s" fill="freeze"/></rect><text x="58.0" y="128.83333333333334" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >149</text><text x="58.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Mon</text><rect x="94" y="138.7" width="36" height="123.3" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="123.3" begin="0.08s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="138.7" begin="0.08s" dur="0.8s" fill="freeze"/></rect><text x="112.0" y="129.66666666666669" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >148</text><text x="112.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Tue</text><rect x="148" y="123.7" width="36" height="138.3" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="138.3" begin="0.16s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="123.7" begin="0.16s" dur="0.8s" fill="freeze"/></rect><text x="166.0" y="114.66666666666666" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >166</text><text x="166.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Wed</text><rect x="202" y="162.0" width="36" height="100.0" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="100.0" begin="0.24s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="162.0" begin="0.24s" dur="0.8s" fill="freeze"/></rect><text x="220.0" y="153.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >120</text><text x="220.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Thu</text><rect x="256" y="152.0" width="36" height="110.0" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="110.0" begin="0.32s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="152.0" begin="0.32s" dur="0.8s" fill="freeze"/></rect><text x="274.0" y="143.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >132</text><text x="274.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Fri</text><rect x="310" y="157.0" width="36" height="105.0" rx="8" fill="#fff" fill-opacity="0.22">
+          <animate attributeName="height" from="0" to="105.0" begin="0.40s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="157.0" begin="0.40s" dur="0.8s" fill="freeze"/></rect><text x="328.0" y="148.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="400" fill="#94a3b8" >126</text><text x="328.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#64748b" >Sat</text><rect x="364" y="112.0" width="36" height="150.0" rx="8" fill="url(#accentV)" fill-opacity="1">
+          <animate attributeName="height" from="0" to="150.0" begin="0.48s" dur="0.8s" fill="freeze"/>
+          <animate attributeName="y" from="262" to="112.0" begin="0.48s" dur="0.8s" fill="freeze"/></rect><text x="382.0" y="103.0" text-anchor="middle" font-family="'JetBrains Mono','Fira Code',Consolas,monospace" font-size="12" font-weight="600" fill="#e2e8f0" >180</text><text x="382.0" y="286" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#e2e8f0" >Sun</text><text x="220.0" y="318" text-anchor="middle" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif" font-size="13" font-weight="400" fill="#94a3b8" >most active day: Sunday</text>
+</g>
+</svg>
